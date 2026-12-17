@@ -32,11 +32,11 @@ function Home() {
     <Header/>
     <main>
       <section className="hero section-shell" id="home"><div className="hero-copy">
-        <div className="availability"><span className="pulse"/> TECHNOLOGY DELIVERY &amp; OPERATIONS LEADER</div>
-        <h1>Turning technology strategy into <em>reliable delivery</em> and measurable business outcomes.</h1>
+        <div className="availability"><span className="pulse"/> TECHNOLOGY LEADERSHIP · GLOBAL DELIVERY · TRANSFORMATION</div>
+        <h1>I lead technology teams and build platforms that <em>deliver meaningful business impact.</em></h1>
         <p className="hero-intro">{profile.intro}</p>
         <div className="hero-meta"><span><MapPin size={16}/>{profile.location}</span><a href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={16}/> LinkedIn <ArrowUpRight size={13}/></a></div>
-        <div className="hero-actions"><a className="button" href="#experience">View Experience <ArrowRight size={16}/></a><a className="button button-outline" href={profile.email ? `mailto:${profile.email}?subject=Resume%20request` : '#contact'}><Download size={16}/> Request Resume</a><a className="text-link" href="#contact">Contact Me <ArrowUpRight size={15}/></a></div>
+        <div className="hero-actions"><a className="button" href="#experience">Explore My Work <ArrowRight size={16}/></a><a className="button button-outline" href={profile.email ? `mailto:${profile.email}?subject=Resume%20request` : '#contact'}><Download size={16}/> Request Resume</a><a className="text-link" href="#contact">Contact Me <ArrowUpRight size={15}/></a></div>
       </div><div className="hero-visual"><div className="visual-orbit orbit-one"/><div className="visual-orbit orbit-two"/><div className="visual-core"><span>MA</span><small>STRATEGY<br/>TO DELIVERY</small></div><div className="float-card card-top"><Layers3 size={17}/><span>Programme delivery</span></div><div className="float-card card-bottom"><ShieldCheck size={17}/><span>Operational reliability</span></div><div className="visual-caption">BUSINESS ALIGNMENT <b>•</b> DELIVERY GOVERNANCE <b>•</b> CONTINUOUS IMPROVEMENT</div></div>
       </section>
       <section className="metrics section-shell">{metrics.map(([value,label])=><div className="metric" key={label}><strong>{value}</strong><span>{label}</span></div>)}</section>
