@@ -40,7 +40,7 @@ jobs:
 
   deploy:
     name: Deploy Firebase Hosting
-    if: github.event_name != 'pull_request'
+    if: github.event_name == 'workflow_dispatch'
     needs: build
     runs-on: ubuntu-latest
     environment: production
